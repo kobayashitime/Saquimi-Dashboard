@@ -1,0 +1,2964 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursos y Entregables — SAQUIMI · Periodo Feb–Mar 2026</title>
+    <link rel="icon" type="image/png" href="./assets/img/01. Logotipos/Isotipo original.png">
+    <link rel="apple-touch-icon" href="./assets/img/01. Logotipos/Isotipo original.png">
+    <!-- Firebase config (opcional) -->
+    <script>const FIREBASE_URL = 'https://saquimi-reels-4d792-default-rtdb.firebaseio.com';</script>
+    <style>
+        /* ── FONTS ── */
+        @font-face {
+            font-family: 'Special Gothic';
+            src: url('./assets/font/Special Gothic Expanded One/SpecialGothicExpandedOne-Regular.ttf') format('truetype');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'Teachers';
+            src: url('./assets/font/Teachers/static/Teachers-Regular.ttf') format('truetype');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'Teachers';
+            src: url('./assets/font/Teachers/static/Teachers-Medium.ttf') format('truetype');
+            font-weight: 500;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'Teachers';
+            src: url('./assets/font/Teachers/static/Teachers-SemiBold.ttf') format('truetype');
+            font-weight: 600;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'Teachers';
+            src: url('./assets/font/Teachers/static/Teachers-Bold.ttf') format('truetype');
+            font-weight: 700;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        :root {
+            --navy: #12507F;
+            --navy-dk: #0a2d47;
+            --bg: #071423;
+            --surface: rgba(18, 80, 127, 0.18);
+            --card: rgba(18, 80, 127, 0.28);
+            --border: rgba(41, 222, 161, 0.15);
+            --border-md: rgba(41, 222, 161, 0.32);
+            --mint: #29DEA1;
+            --teal: #27A089;
+            --light: #E9EFF4;
+            --text: #e9eff4;
+            --muted: #6b8fa8;
+            --dim: #1c3f5c;
+            --red: #ef4444;
+            --yellow: #f59e0b;
+            --green: #10b981;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Teachers', 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5 {
+            font-family: 'Special Gothic', 'Teachers', sans-serif;
+            font-weight: 400;
+        }
+
+        /* ── BRAND BLOBS ── */
+        .page-blobs {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+
+
+
+
+
+
+
+        .blob {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(90px);
+        }
+
+        .blob-1 {
+            width: 700px;
+            height: 700px;
+            background: var(--mint);
+            top: -220px;
+            right: -140px;
+            opacity: 0.10;
+            animation: blobFloat 9s ease-in-out infinite;
+        }
+
+        .blob-2 {
+            width: 500px;
+            height: 500px;
+            background: var(--teal);
+            bottom: -150px;
+            left: -100px;
+            opacity: 0.10;
+            animation: blobFloat 12s ease-in-out infinite reverse;
+        }
+
+        .blob-3 {
+            width: 300px;
+            height: 300px;
+            background: var(--navy);
+            top: 55%;
+            left: 42%;
+            opacity: 0.07;
+            animation: blobFloat 7s ease-in-out infinite 3s;
+        }
+
+        @keyframes blobFloat {
+
+            0%,
+            100% {
+                transform: translate(0, 0) scale(1);
+            }
+
+            33% {
+                transform: translate(20px, -28px) scale(1.05);
+            }
+
+            66% {
+                transform: translate(-14px, 18px) scale(0.95);
+            }
+        }
+
+
+        /* ── GRID ── */
+
+
+        /* ── MOLECULAR GRAPHICS ── */
+        .mol-deco {
+            position: fixed;
+            pointer-events: none;
+            z-index: 0;
+            user-select: none;
+            opacity: 0.055;
+        }
+
+        .mol-1 {
+            width: 340px;
+            top: 10%;
+            right: 4%;
+            animation: molFloat 14s ease-in-out infinite;
+        }
+
+        .mol-2 {
+            width: 270px;
+            bottom: 18%;
+            left: 1%;
+            animation: molFloat 10s ease-in-out infinite 5s;
+        }
+
+        @keyframes molFloat {
+
+            0%,
+            100% {
+                transform: translateY(0) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-18px) rotate(4deg);
+            }
+        }
+
+        /* ── HEADER ── */
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 12px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            background: rgba(7, 20, 35, 0.90);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            z-index: 100;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .nav-logo-img {
+            height: 38px;
+            width: auto;
+            display: block;
+        }
+
+        .logo-sub {
+            font-size: 11px;
+            color: var(--muted);
+            font-weight: 400;
+        }
+
+        .badge {
+            font-size: 11px;
+            font-weight: 600;
+            padding: 5px 13px;
+            border-radius: 20px;
+            background: rgba(41, 222, 161, 0.08);
+            border: 1px solid var(--border-md);
+            color: var(--mint);
+            letter-spacing: .5px;
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .badge strong {
+            color: #fff;
+        }
+
+        /* ── MAIN TABS ── */
+        .main-nav {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            padding: 16px 40px;
+            border-bottom: 1px solid var(--border);
+            background: rgba(7, 20, 35, 0.4);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 63px;
+            z-index: 90;
+            overflow-x: auto;
+        }
+
+        .main-tab-btn {
+            background: transparent;
+            border: none;
+            color: var(--muted);
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .main-tab-btn:hover {
+            color: var(--text);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .main-tab-btn.active {
+            color: var(--mint);
+            background: rgba(41, 222, 161, 0.1);
+        }
+
+        .main-tab-btn span {
+            font-size: 16px;
+        }
+
+        .module-panel {
+            display: none;
+            padding-bottom: 60px;
+        }
+
+        .module-panel.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ── HERO GENERAL ── */
+        .hero {
+            padding: 40px 40px 20px;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--mint);
+            background: rgba(41, 222, 161, 0.08);
+            border: 1px solid var(--border-md);
+            padding: 6px 16px;
+            border-radius: 20px;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 {
+            font-size: 34px;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 12px;
+            letter-spacing: -0.3px;
+        }
+
+        .hero h1 span {
+            background: linear-gradient(90deg, var(--mint), var(--teal));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: transparent;
+        }
+
+        .hero p {
+            color: var(--muted);
+            font-size: 15px;
+            line-height: 1.65;
+        }
+
+        /* ── MODULE SHARED COMPONENTS ── */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .section-label {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--mint);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .section-label::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+        }
+
+        .card-box {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 24px;
+            backdrop-filter: blur(8px);
+            transition: all 0.2s;
+        }
+
+        .card-box:hover {
+            border-color: var(--border-md);
+        }
+
+        .copy-btn {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 16px;
+            background: rgba(41, 222, 161, .07);
+            border: 1px solid var(--border-md);
+            border-radius: 8px;
+            color: var(--text);
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all .2s;
+            font-family: 'Teachers', sans-serif;
+            width: fit-content;
+            margin-top: 16px;
+        }
+
+        .copy-btn:hover {
+            border-color: var(--mint);
+            background: rgba(41, 222, 161, .14);
+            color: var(--mint);
+        }
+
+        .copy-btn.copied {
+            border-color: var(--mint);
+            color: var(--mint);
+            background: rgba(41, 222, 161, .2);
+        }
+
+        .select-filter {
+            width: 100%;
+            max-width: 320px;
+            padding: 12px 16px;
+            background: rgba(7, 20, 35, 0.8);
+            border: 1px solid var(--border-md);
+            color: var(--text);
+            border-radius: 8px;
+            font-size: 14px;
+            font-family: inherit;
+            outline: none;
+            margin-bottom: 24px;
+            cursor: pointer;
+        }
+
+        .select-filter:focus {
+            border-color: var(--mint);
+        }
+
+        .filter-group {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 32px;
+            flex-wrap: wrap;
+        }
+
+        .filter-group select {
+            max-width: 250px;
+        }
+
+        /* ── MODULE 1: REELS & GUIONES ── */
+        /* Reusing existing reels code styles */
+        .tabs {
+            display: flex;
+            gap: 8px;
+            overflow-x: auto;
+            padding-bottom: 4px;
+            margin-bottom: 32px;
+            scrollbar-width: none;
+        }
+
+        .tabs::-webkit-scrollbar {
+            display: none;
+        }
+
+        .tab-btn {
+            flex-shrink: 0;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--muted);
+            padding: 10px 20px;
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all .2s;
+            white-space: nowrap;
+            font-family: 'Teachers', sans-serif;
+            backdrop-filter: blur(8px);
+        }
+
+        .tab-btn:hover {
+            border-color: var(--border-md);
+            color: var(--text);
+        }
+
+        .tab-btn.active {
+            background: linear-gradient(135deg, var(--navy), var(--teal));
+            border-color: var(--mint);
+            color: #fff;
+            box-shadow: 0 0 22px rgba(41, 222, 161, .2);
+        }
+
+        .tab-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 18px;
+            height: 18px;
+            background: rgba(255, 255, 255, .15);
+            border-radius: 5px;
+            font-size: 10px;
+            font-weight: 700;
+            margin-right: 6px;
+        }
+
+        .reel-panel {
+            display: none;
+        }
+
+        .reel-panel.active {
+            display: block;
+        }
+
+        .reel-layout {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 32px;
+            align-items: start;
+        }
+
+        /* Phone mockup */
+        .phone-wrap {
+            position: sticky;
+            top: 140px;
+        }
+
+        .phone {
+            width: 240px;
+            height: 430px;
+            background: var(--navy-dk);
+            border-radius: 36px;
+            border: 2px solid rgba(41, 222, 161, .22);
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 0 50px rgba(41, 222, 161, .08), 0 40px 80px rgba(0, 0, 0, .55);
+            margin: 0 auto;
+        }
+
+        .phone-notch {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 22px;
+            background: var(--navy-dk);
+            border-radius: 0 0 14px 14px;
+            z-index: 10;
+        }
+
+        .phone-screen {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(180deg, #0a1d30 0%, var(--bg) 100%);
+        }
+
+        .scene-display {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 30px 16px 20px;
+            text-align: center;
+        }
+
+        .scene-num-badge {
+            position: absolute;
+            top: 28px;
+            right: 10px;
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: var(--mint);
+            text-transform: uppercase;
+            opacity: .8;
+        }
+
+        .scene-icon-big {
+            font-size: 42px;
+            margin-bottom: 10px;
+            animation: floatIcon 3s ease-in-out infinite;
+        }
+
+        @keyframes floatIcon {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-6px);
+            }
+        }
+
+        .scene-label {
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--mint);
+            margin-bottom: 8px;
+            opacity: .8;
+        }
+
+        .scene-quote {
+            font-size: 11px;
+            line-height: 1.5;
+            color: var(--text);
+            font-style: italic;
+            padding: 0 4px;
+        }
+
+        .scene-overlay {
+            position: absolute;
+            bottom: 52px;
+            left: 10px;
+            right: 10px;
+            background: rgba(41, 222, 161, .12);
+            border: 1px solid rgba(41, 222, 161, .35);
+            border-radius: 8px;
+            padding: 6px 10px;
+            font-size: 9px;
+            color: var(--mint);
+            text-align: center;
+            font-weight: 600;
+            letter-spacing: .5px;
+        }
+
+        .phone-progress {
+            position: absolute;
+            bottom: 24px;
+            left: 16px;
+            right: 16px;
+            height: 3px;
+            background: rgba(255, 255, 255, .1);
+            border-radius: 3px;
+            overflow: hidden;
+        }
+
+        .phone-progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, var(--navy), var(--mint));
+            border-radius: 3px;
+            transition: width .3s linear;
+        }
+
+        .scene-dots {
+            display: flex;
+            gap: 4px;
+            justify-content: center;
+            position: absolute;
+            bottom: 12px;
+            left: 0;
+            right: 0;
+        }
+
+        .scene-dot {
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: var(--dim);
+            transition: background .3s;
+        }
+
+        .scene-dot.active {
+            background: var(--mint);
+        }
+
+        .characters-tag {
+            margin-top: 16px;
+            text-align: center;
+            font-size: 11px;
+            color: var(--muted);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 8px 12px;
+            width: 240px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.4;
+            backdrop-filter: blur(8px);
+        }
+
+        .characters-tag strong {
+            color: var(--mint);
+            display: block;
+            margin-bottom: 2px;
+            font-size: 9px;
+            text-transform: uppercase;
+            letter-spacing: .8px;
+        }
+
+        .reel-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .reel-number {
+            width: 40px;
+            height: 40px;
+            flex-shrink: 0;
+            background: linear-gradient(135deg, var(--navy), var(--teal));
+            border-radius: 12px;
+            border: 1px solid rgba(41, 222, 161, .3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        .reel-title {
+            font-size: 20px;
+            font-weight: 400;
+            margin-bottom: 2px;
+            font-family: 'Special Gothic', sans-serif;
+        }
+
+        .reel-subtitle {
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .scenes-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 32px;
+        }
+
+        .scene-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px 18px;
+            display: grid;
+            grid-template-columns: 32px 1fr 1fr auto;
+            gap: 14px;
+            align-items: start;
+            cursor: pointer;
+            transition: all .2s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .scene-card::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: transparent;
+            border-radius: 3px 0 0 3px;
+            transition: background .2s;
+        }
+
+        .scene-card:hover {
+            border-color: var(--border-md);
+        }
+
+        .scene-card:hover::before {
+            background: var(--mint);
+        }
+
+        .scene-card.active-scene {
+            border-color: rgba(41, 222, 161, .4);
+            background: rgba(41, 222, 161, .05);
+        }
+
+        .scene-card.active-scene::before {
+            background: var(--mint);
+        }
+
+        .sc-num {
+            width: 28px;
+            height: 28px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--muted);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .scene-card.active-scene .sc-num {
+            background: var(--mint);
+            border-color: var(--mint);
+            color: var(--navy-dk);
+        }
+
+        .sc-name {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 4px;
+        }
+
+        .sc-desc {
+            font-size: 11px;
+            color: var(--muted);
+            line-height: 1.5;
+        }
+
+        .sc-dialog {
+            font-size: 12px;
+            color: #9fc0d8;
+            font-style: italic;
+            line-height: 1.5;
+        }
+
+        .sc-dialog strong {
+            color: var(--mint);
+            font-style: normal;
+            font-size: 10px;
+            display: block;
+            margin-bottom: 3px;
+            font-weight: 600;
+            letter-spacing: .5px;
+        }
+
+        .sc-dur {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--mint);
+            background: rgba(41, 222, 161, .1);
+            border: 1px solid rgba(41, 222, 161, .25);
+            border-radius: 6px;
+            padding: 4px 8px;
+            white-space: nowrap;
+            flex-shrink: 0;
+            height: fit-content;
+        }
+
+        .copyout-box {
+            border-left: 3px solid var(--mint);
+            border-radius: 0 12px 12px 0;
+        }
+
+        .copyout-text {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #c8d8e4;
+            white-space: pre-line;
+        }
+
+        /* ── MODULE 3 & 4 (WHATSAPP/MAILING/ARTES) SPECIFIC ── */
+        .copy-text-area {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #c8d8e4;
+            white-space: pre-line;
+        }
+
+        .badge-sm {
+            display: inline-flex;
+            font-size: 10px;
+            font-weight: 700;
+            background: rgba(41, 222, 161, 0.15);
+            color: var(--mint);
+            padding: 4px 10px;
+            border-radius: 12px;
+            margin-bottom: 12px;
+        }
+
+        .badge-teal {
+            background: rgba(39, 160, 137, 0.15);
+            color: var(--teal);
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        /* Artes Image Drop & Viewer */
+        .arte-preview-box {
+            width: 100%;
+            height: 400px;
+            border: 2px dashed var(--border-md);
+            border-radius: 12px;
+            background: rgba(18, 80, 127, 0.1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            position: relative;
+            transition: all 0.3s;
+        }
+
+        .arte-preview-box.drag-over {
+            border-color: var(--mint);
+            background: rgba(41, 222, 161, 0.05);
+        }
+
+        .arte-preview-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: none;
+        }
+
+        .arte-placeholder {
+            text-align: center;
+            color: var(--muted);
+        }
+
+        .arte-placeholder span {
+            font-size: 32px;
+            display: block;
+            margin-bottom: 12px;
+            opacity: 0.5;
+        }
+
+        .upload-input {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            cursor: pointer;
+        }
+
+        /* ── SECTION: DISEÑOS INDEPENDIENTES ── */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+
+        .design-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+            backdrop-filter: blur(8px);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .design-card-img {
+            width: 100%;
+            height: 220px;
+            background: rgba(0, 0, 0, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .design-card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .design-card-content {
+            padding: 20px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .design-card-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            font-family: 'Special Gothic', sans-serif;
+        }
+
+        .design-card-desc {
+            font-size: 13px;
+            color: var(--muted);
+            line-height: 1.5;
+            margin-bottom: 16px;
+            flex: 1;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 28px 40px;
+            text-align: center;
+            font-size: 11px;
+            color: var(--muted);
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-logo {
+            height: 26px;
+            width: auto;
+            opacity: 0.45;
+            margin: 0 auto 10px;
+            display: block;
+        }
+
+        /* ── DYNAMIC MODULE: CREATIVOS ── */
+        #admin-upload-panel {
+            display: none;
+            /* shown via JS for admin */
+        }
+
+        .admin-panel-box {
+            background: rgba(18, 80, 127, 0.22);
+            border: 1px solid var(--border-md);
+            border-radius: 14px;
+            padding: 28px 32px;
+            margin-bottom: 36px;
+        }
+
+        .admin-panel-box h3 {
+            font-size: 18px;
+            margin-bottom: 20px;
+            color: var(--mint);
+        }
+
+        .upload-form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+
+        @media (max-width: 800px) {
+            .upload-form-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .form-field {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .form-field label {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--muted);
+            letter-spacing: .8px;
+            text-transform: uppercase;
+        }
+
+        .form-field input,
+        .form-field select,
+        .form-field textarea {
+            background: rgba(7, 20, 35, 0.8);
+            border: 1px solid var(--border-md);
+            color: var(--text);
+            border-radius: 8px;
+            padding: 10px 14px;
+            font-size: 14px;
+            font-family: inherit;
+            outline: none;
+            transition: border-color .2s;
+        }
+
+        .form-field input:focus,
+        .form-field select:focus,
+        .form-field textarea:focus {
+            border-color: var(--mint);
+        }
+
+        .form-field select option {
+            background: #0a1d30;
+        }
+
+        .upload-submit-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 28px;
+            background: linear-gradient(135deg, var(--navy), var(--teal));
+            border: 1px solid var(--mint);
+            border-radius: 10px;
+            color: #fff;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            font-family: inherit;
+            transition: all .2s;
+        }
+
+        .upload-submit-btn:hover {
+            box-shadow: 0 0 24px rgba(41, 222, 161, .3);
+            transform: translateY(-1px);
+        }
+
+        .upload-submit-btn:disabled {
+            opacity: .5;
+            cursor: not-allowed;
+        }
+
+        /* Creatives Grid */
+        .creatives-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 20px;
+            margin-bottom: 36px;
+        }
+
+        .creative-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 20px;
+            backdrop-filter: blur(8px);
+            transition: all .2s;
+            position: relative;
+        }
+
+        .creative-card:hover {
+            border-color: var(--border-md);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, .25);
+        }
+
+        .creative-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+
+        .creative-card-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 4px;
+        }
+
+        .creative-card-desc {
+            font-size: 12px;
+            color: var(--muted);
+            line-height: 1.5;
+        }
+
+        .creative-status-badge {
+            flex-shrink: 0;
+            font-size: 10px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 20px;
+            border: 1px solid;
+            white-space: nowrap;
+        }
+
+        .card-admin-actions {
+            position: absolute;
+            top: 14px;
+            right: 14px;
+        }
+
+        .action-btn {
+            background: none;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 5px 10px;
+            cursor: pointer;
+            font-size: 14px;
+            color: var(--text);
+            transition: all .2s;
+        }
+
+        .action-btn.danger:hover {
+            border-color: var(--red);
+            color: var(--red);
+        }
+
+        .action-btn.approve {
+            background: rgba(16, 185, 129, .1);
+            border-color: var(--green);
+            color: var(--green);
+        }
+
+        .action-btn.reject {
+            background: rgba(239, 68, 68, .1);
+            border-color: var(--red);
+            color: var(--red);
+        }
+
+        .action-btn.approve:hover {
+            background: rgba(16, 185, 129, .2);
+        }
+
+        .action-btn.reject:hover {
+            background: rgba(239, 68, 68, .2);
+        }
+
+        .card-status-actions {
+            display: flex;
+            gap: 8px;
+            margin-top: 12px;
+        }
+
+        .card-status-actions .action-btn {
+            flex: 1;
+            text-align: center;
+            font-size: 12px;
+            font-weight: 700;
+            font-family: inherit;
+        }
+
+        .card-file-preview {
+            margin-bottom: 12px;
+        }
+
+        /* Comments */
+        .comments-toggle {
+            font-size: 12px;
+            color: var(--muted);
+            cursor: pointer;
+            padding: 8px 0 0;
+            border-top: 1px solid var(--border);
+            margin-top: 14px;
+            transition: color .2s;
+        }
+
+        .comments-toggle:hover {
+            color: var(--mint);
+        }
+
+        .comments-section {
+            margin-top: 14px;
+        }
+
+        .comment-item {
+            background: rgba(18, 80, 127, .12);
+            border-radius: 8px;
+            padding: 10px 14px;
+            margin-bottom: 8px;
+        }
+
+        .comment-author {
+            font-size: 10px;
+            font-weight: 700;
+            color: var(--mint);
+            margin-bottom: 4px;
+            letter-spacing: .5px;
+        }
+
+        .comment-text {
+            font-size: 13px;
+            color: #c8d8e4;
+            line-height: 1.5;
+        }
+
+        .comment-input {
+            width: 100%;
+            background: rgba(7, 20, 35, .8);
+            border: 1px solid var(--border-md);
+            color: var(--text);
+            border-radius: 8px;
+            padding: 10px 14px;
+            font-size: 13px;
+            font-family: inherit;
+            outline: none;
+            resize: vertical;
+            min-height: 72px;
+            transition: border-color .2s;
+        }
+
+        .comment-input:focus {
+            border-color: var(--mint);
+        }
+
+        .comment-form {
+            margin-top: 12px;
+        }
+
+        /* Empty state */
+        .empty-state {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 60px 20px;
+            color: var(--muted);
+        }
+
+        .empty-state span {
+            font-size: 42px;
+            display: block;
+            margin-bottom: 16px;
+            opacity: .5;
+        }
+
+        /* Loading */
+        .loading-spinner {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 14px;
+            padding: 48px;
+            color: var(--muted);
+            font-size: 13px;
+            grid-column: 1 / -1;
+        }
+
+        .loading-spinner.small {
+            padding: 16px;
+        }
+
+        .spinner {
+            width: 32px;
+            height: 32px;
+            border: 3px solid var(--border);
+            border-top-color: var(--mint);
+            border-radius: 50%;
+            animation: spin .8s linear infinite;
+        }
+
+        .loading-spinner.small .spinner {
+            width: 20px;
+            height: 20px;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .muted-text {
+            font-size: 12px;
+            color: var(--muted);
+            font-style: italic;
+        }
+
+        @keyframes slideInToast {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ── CENTRADO GLOBAL ── */
+        .tabs-wrapper {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 40px 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 40px 40px 20px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .module-panel {
+            padding-bottom: 60px;
+        }
+
+
+        /* Admin table */
+        .admin-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+        }
+
+        .admin-table th {
+            text-align: left;
+            padding: 10px 14px;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: .8px;
+            text-transform: uppercase;
+            color: var(--muted);
+            border-bottom: 1px solid var(--border-md);
+        }
+
+        .admin-table td {
+            padding: 12px 14px;
+            border-bottom: 1px solid var(--border);
+            vertical-align: middle;
+        }
+
+        .admin-table tr:hover td {
+            background: rgba(41, 222, 161, 0.04);
+        }
+
+        .admin-select {
+            background: rgba(7, 20, 35, .8);
+            border: 1px solid var(--border-md);
+            color: var(--text);
+            border-radius: 6px;
+            padding: 5px 8px;
+            font-size: 12px;
+            font-family: inherit;
+            outline: none;
+        }
+
+        .admin-select:focus {
+            border-color: var(--mint);
+        }
+
+        .admin-select option {
+            background: #0a1d30;
+        }
+
+        .user-status-badge {
+            font-size: 11px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 20px;
+        }
+
+        .user-status-badge.active {
+            color: var(--green);
+            background: rgba(16, 185, 129, .1);
+        }
+
+        .user-status-badge.inactive {
+            color: var(--muted);
+            background: rgba(100, 116, 139, .1);
+        }
+
+        /* Google login btn */
+        .google-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            padding: 12px;
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            color: #1e293b;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            font-family: inherit;
+            margin-bottom: 20px;
+            transition: all .2s;
+        }
+
+        .google-btn:hover {
+            box-shadow: 0 2px 12px rgba(0, 0, 0, .15);
+            transform: translateY(-1px);
+        }
+
+        .auth-divider {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .auth-divider::before,
+        .auth-divider::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border-md);
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    </div>
+
+    <img src="./assets/img/03. Gráficos complementarios/Molécula 1.png" alt="" aria-hidden="true"
+        class="mol-deco mol-1">
+    <img src="./assets/img/03. Gráficos complementarios/Molécula 2.png" alt="" aria-hidden="true"
+        class="mol-deco mol-2">
+
+    <header>
+        <div class="logo-area">
+            <img src="./assets/img/01. Logotipos/Logotipo original.png" alt="SAQUIMI" class="nav-logo-img">
+            <div class="logo-sub">Tratamiento químico del agua · Industrial</div>
+        </div>
+        <div style="display:flex; gap:16px; align-items:center;">
+            <!-- Brand Switcher: solo visible para admins -->
+            <div id="brand-switcher-box" style="display:none; align-items:center; gap:8px;">
+                <label style="font-size:11px; color:var(--muted); white-space:nowrap;">Cuenta:</label>
+                <select id="brand-switcher" class="select-filter"
+                    style="margin-bottom:0; font-size:12px; padding:5px 10px;"
+                    onchange="switchBrand(this.value)"></select>
+            </div>
+            <div class="badge">
+                PERIODO: <strong>18 FEB - 18 ABR 2026</strong>
+            </div>
+            <button id="auth-btn" class="main-tab-btn"
+                style="font-size:12px; padding:6px 12px; border:1px solid var(--border-md);">
+                <span>👤</span> Iniciar sesión
+            </button>
+        </div>
+    </header>
+
+    <div class="main-nav">
+        <button class="main-tab-btn active" onclick="switchMainTab('module-reels', this)">
+            <span>🎬</span> Reels & Guiones
+        </button>
+        <button class="main-tab-btn" onclick="switchMainTab('module-whatsapp', this)">
+            <span>💬</span> Propuestas WhatsApp
+        </button>
+        <button class="main-tab-btn" onclick="switchMainTab('module-mailing', this)">
+            <span>📧</span> Propuestas Mailing
+        </button>
+        <button class="main-tab-btn" onclick="switchMainTab('module-artes', this)">
+            <span>🎨</span> Contenido & Artes
+        </button>
+
+        <button class="main-tab-btn" onclick="switchMainTab('module-creativos', this)">
+            <span>📁</span> Materiales
+        </button>
+        <button class="main-tab-btn" id="admin-nav-tab" style="display:none;"
+            onclick="switchMainTab('module-admin', this)">
+            <span>🔐</span> Admin
+        </button>
+    </div>
+
+    <!-- ==============================================
+     MÓDULO 1: REELS & GUIONES (HEREDADO)
+     ============================================== -->
+    <div id="module-reels" class="module-panel active">
+        <div class="hero">
+            <div class="hero-tag">Audiovisual</div>
+            <h1>Guiones para <span>Reels</span></h1>
+            <p>5 guiones con diferenciadores reales: 30 años de experiencia, ISO 9001:2025,<br>laboratorio
+                físico-químico propio y CTA de visita técnica.</p>
+        </div>
+
+        <div class="container tabs-wrapper">
+            <div class="tabs">
+                <button class="tab-btn active" data-reel="0" onclick="switchReel(0)"><span class="tab-num">1</span>FOMO
+                    preventivo</button>
+                <button class="tab-btn" data-reel="1" onclick="switchReel(1)"><span class="tab-num">2</span>Prueba
+                    social</button>
+                <button class="tab-btn" data-reel="2" onclick="switchReel(2)"><span class="tab-num">3</span>Propuesta de
+                    valor</button>
+                <button class="tab-btn" data-reel="3" onclick="switchReel(3)"><span
+                        class="tab-num">4</span>Chillers</button>
+                <button class="tab-btn" data-reel="4" onclick="switchReel(4)"><span class="tab-num">5</span>Servicio
+                    integral</button>
+            </div>
+
+            <!-- REEL 1 -->
+            <div class="reel-panel active" id="reel-0">
+                <div class="reel-layout">
+                    <div class="phone-wrap">
+                        <div class="phone">
+                            <div class="phone-notch"></div>
+                            <div class="phone-screen">
+                                <div class="scene-num-badge" id="r0-scene-badge">ESCENA 1 / 5</div>
+                                <div class="scene-display">
+                                    <div class="scene-icon-big" id="r0-icon">⚙️</div>
+                                    <div class="scene-label" id="r0-label">Hook</div>
+                                    <div class="scene-quote" id="r0-quote">"Si el equipo sigue operando pero el consumo
+                                        sube… no es normal."</div>
+                                    <div class="scene-overlay" id="r0-overlay">Si funciona… ¿por qué cuesta más?</div>
+                                </div>
+                                <div class="phone-progress">
+                                    <div class="phone-progress-bar" id="r0-bar" style="width:0%"></div>
+                                </div>
+                                <div class="scene-dots" id="r0-dots">
+                                    <div class="scene-dot active"></div>
+                                    <div class="scene-dot"></div>
+                                    <div class="scene-dot"></div>
+                                    <div class="scene-dot"></div>
+                                    <div class="scene-dot"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reel-content">
+                        <div class="reel-header">
+                            <div class="reel-number">1</div>
+                            <div class="reel-title-block">
+                                <div class="reel-title">FOMO preventivo</div>
+                                <div class="reel-subtitle">Agua fuera de control · Costo silencioso</div>
+                            </div>
+                        </div>
+                        <div class="section-label">Copy Out (caption)</div>
+                        <div class="card-box copyout-box">
+                            <div class="copyout-text" id="co-0">Si el sistema opera pero consume más energía de lo
+                                normal, el problema casi siempre está en el agua.
+
+                                Incrustación, corrosión o parámetros del agua fuera de rango elevan kWh, aumentan el
+                                riesgo de paro y silenciosamente te cuestan más cada mes.
+
+                                En SAQUIMI hacemos el diagnóstico técnico del agua, diseñamos el programa químico y
+                                documentamos cada intervención — con 30 años de experiencia y Certificación ISO
+                                9001:2025.
+
+                                Agenda tu diagnóstico técnico. Te decimos qué está pasando en tu sistema.</div>
+                            <button class="copy-btn" onclick="copyText('co-0', this)"><span>⎘</span> Copiar
+                                caption</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- (Los otros reels se pueden expandir igual, pongo el de prueba social por simplicidad) -->
+            <!-- REEL 2 -->
+            <div class="reel-panel" id="reel-1">
+                <div class="reel-layout">
+                    <div class="phone-wrap">
+                        <div class="phone">
+                            <div class="phone-notch"></div>
+                            <div class="phone-screen">
+                                <div class="scene-num-badge" id="r1-scene-badge">ESCENA 1 / 5</div>
+                                <div class="scene-display">
+                                    <div class="scene-icon-big" id="r1-icon">📋</div>
+                                    <div class="scene-label" id="r1-label">30 años de experiencia</div>
+                                    <div class="scene-quote" id="r1-quote">"Ser respaldado por más de 30 años de
+                                        experiencia te enseña una cosa: en industria necesitas certeza, no promesas."
+                                    </div>
+                                    <div class="scene-overlay" id="r1-overlay">30 años de experiencia</div>
+                                </div>
+                                <div class="phone-progress">
+                                    <div class="phone-progress-bar" id="r1-bar" style="width:0%"></div>
+                                </div>
+                                <div class="scene-dots" id="r1-dots">
+                                    <div class="scene-dot active"></div>
+                                    <div class="scene-dot"></div>
+                                    <div class="scene-dot"></div>
+                                    <div class="scene-dot"></div>
+                                    <div class="scene-dot"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reel-content">
+                        <div class="reel-header">
+                            <div class="reel-number">2</div>
+                            <div class="reel-title-block">
+                                <div class="reel-title">Prueba social</div>
+                                <div class="reel-subtitle">30 años · ISO 9001:2015 · Clientes de largo plazo</div>
+                            </div>
+                        </div>
+                        <div class="section-label">Copy Out (caption)</div>
+                        <div class="card-box copyout-box">
+                            <div class="copyout-text" id="co-1">Treinta años de experiencia no se improvisan.
+
+                                SAQUIMI lleva más de tres décadas formulando tratamientos químicos del agua para
+                                industria — respaldado por un sistema de calidad certificado en ISO 9001:2025 y
+                                clíentes que confían en nosotros por años.
+
+                                Lo que distingue a SAQUIMI no es solo el servicio: son los productos químicos
+                                formulados específicamente para cada sistema, la documentación de cada visita y el
+                                laboratorio de análisis físico-químico que respalda cada decisión técnica.
+
+                                ¿Cuentas con proveedor pero no recibes los mejores resultados? ¿No hay un seguimiento
+                                documentado? Vale la pena revisar. Agenda tu visita de diagnóstico.</div>
+                            <button class="copy-btn" onclick="copyText('co-1', this)"><span>⎘</span> Copiar
+                                caption</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- ══════════ REEL 3 ══════════ -->
+            <div class="reel-panel" id="reel-2">
+                <div class="reel-layout">
+                    <div class="phone-wrap">
+                        <div class="phone">
+                            <div class="phone-notch"></div>
+                            <div class="phone-screen">
+                                <div class="scene-num-badge" id="r2-scene-badge">ESCENA 1 / 5</div>
+                                <div class="scene-display">
+                                    <div class="scene-icon-big" id="r2-icon">🚫</div>
+                                    <div class="scene-label" id="r2-label">Romper el mito</div>
+                                    <div class="scene-quote" id="r2-quote">"Esto no es 'echar químico'. Es control del
+                                        agua — y son cosas muy distintas."</div>
+                                    <div class="scene-overlay" id="r2-overlay">Control del agua ≠ echar producto</div>
+                                </div>
+                                <div class="phone-progress">
+                                    <div class="phone-progress-bar" id="r2-bar" style="width:0%"></div>
+                                </div>
+                                <div class="scene-dots" id="r2-dots">
+                                    <div class="scene-dot active"></div>
+                                    <div class="scene-dot"></div>
+                                    <div class="scene-dot"></div>
+                                    <div class="scene-dot"></div>
+                                    <div class="scene-dot"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="characters-tag">
+                            <strong>Personajes</strong>
+                            Gota Pro (mascota técnica) + Ing. Luis (humano guía) interactuando con diagramas.
+                        </div>
+                    </div>
+
+                    <div class="reel-content">
+                        <div class="reel-header">
+                            <div class="reel-number">3</div>
+                            <div class="reel-title-block">
+                                <div class="reel-title">Propuesta de valor</div>
+                                <div class="reel-subtitle">No es "solo químicos" — es control del agua</div>
+                            </div>
+                        </div>
+                        <div class="section-label">Copy Out (caption)</div>
+                        <div class="copyout-box">
+                            <div class="copyout-text" id="co-2">El tratamiento químico del agua no es "echar producto y
+                                listo".
+
+                                Es un programa integral que incluye diagnóstico físico-químico con laboratorio propio,
+                                formulación del químico adecuado para tu sistema específico y seguimiento documentado
+                                con un reporte de hallazgos y recomendaciones en cada visita.
+
+                                En SAQUIMI no solo vendemos química — vendemos estabilidad y control. Más de 30 años
+                                formulando
+                                tratamientos para industria manufacturera, alimenticia, farmacéutica y automotriz en
+                                todo el país (Jalisco, Bajío, Mérida, San Luis y más).
+
+                                Agenda tu diagnóstico técnico. En una visita identificamos el problema y qué tipo
+                                de tratamiento necesita tu planta.</div>
+                            <button class="copy-btn" onclick="copyText('co-2', this)">
+                                <span>⎘</span> Copiar caption
+                            </button>
+                        </div>
+
+                        <div class="section-label">Escenas</div>
+                        <div class="scenes-grid" id="r2-scenes">
+                            <div class="scene-card active-scene" onclick="jumpScene(2,0)">
+                                <div class="sc-num">1</div>
+                                <div>
+                                    <div class="sc-name">Romper el mito</div>
+                                    <div class="sc-desc">Luis y Gota Pro frente a barril "Químicos". Gota: gesto "no".
+                                        Overlay: "Control del agua ≠ echar producto".</div>
+                                </div>
+                                <div class="sc-dialog"><strong>Diálogo</strong>"Esto no es 'echar químico'. Es control
+                                    del agua — y son cosas muy distintas."</div>
+                                <div class="sc-dur">6s</div>
+                            </div>
+                            <div class="scene-card" onclick="jumpScene(2,1)">
+                                <div class="sc-num">2</div>
+                                <div>
+                                    <div class="sc-name">El agua manda</div>
+                                    <div class="sc-desc">Diagrama 3D de circuito de agua. Gota toca puntos críticos:
+                                        "Corrosión", "Incrustación".</div>
+                                </div>
+                                <div class="sc-dialog"><strong>Diálogo</strong>"Si el agua sale de parámetros, puede
+                                    aumentar
+                                    la corrosión o la incrustación en los equipos."</div>
+                                <div class="sc-dur">6s</div>
+                            </div>
+                            <div class="scene-card" onclick="jumpScene(2,2)">
+                                <div class="sc-num">3</div>
+                                <div>
+                                    <div class="sc-name">Programa integral + lab ✦</div>
+                                    <div class="sc-desc">Flujo: "Lab físico-químico → Formulación → Programa de
+                                        tratamiento químico-técnico". Gota va colocando checks. Overlay: "Formulación
+                                        propia".</div>
+                                </div>
+                                <div class="sc-dialog"><strong>Diálogo</strong>"Diagnosticamos en laboratorio,
+                                    formulamos el químico correcto y ejecutamos el programa de tratamiento
+                                    químico-técnico."</div>
+                                <div class="sc-dur">6s</div>
+                            </div>
+                            <div class="scene-card" onclick="jumpScene(2,3)">
+                                <div class="sc-num">4</div>
+                                <div>
+                                    <div class="sc-name">Seguimiento documentado ✦</div>
+                                    <div class="sc-desc">Tablet: parámetros + acciones + fecha. Gota sella "OK". Sistema
+                                        estable. Overlay: "ISO 9001:2015".</div>
+                                </div>
+                                <div class="sc-dialog"><strong>Diálogo</strong>"Y cada visita queda documentada con un
+                                    reporte de hallazgos y recomendaciones."</div>
+                                <div class="sc-dur">6s</div>
+                            </div>
+                            <div class="scene-card" onclick="jumpScene(2,4)">
+                                <div class="sc-num">5</div>
+                                <div>
+                                    <div class="sc-name">CTA</div>
+                                    <div class="sc-desc">Luis y Gota al centro. Overlay: "Diagnóstico sin costo — 1
+                                        llamada".</div>
+                                </div>
+                                <div class="sc-dialog"><strong>Diálogo</strong>"Agenda el diagnóstico. Te decimos
+                                    exactamente qué necesita tu sistema."</div>
+                                <div class="sc-dur">6s</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- ══════════ REEL 4 ══════════ -->
+            <div class="reel-panel" id="reel-3">
+                <div class="reel-layout">
+                    <div class="phone-wrap">
+                        <div class="phone">
+                            <div class="phone-notch"></div>
+                            <div class="phone-screen">
+                                <div class="scene-num-badge" id="r3-scene-badge">ESCENA 1 / 5</div>
+                                <div class="scene-display">
+                                    <div class="scene-icon-big" id="r3-icon">🌡️</div>
+                                    <div class="scene-label" id="r3-label">Hook</div>
+                                    <div class="scene-quote" id="r3-quote">"Tu chiller enfría. Pero consume más de lo
+                                        que debería — eso tiene causa."</div>
+                                    <div class="scene-overlay" id="r3-overlay">Enfría… pero consume más</div>
+                                </div>
+                                <div class="phone-progress">
+                                    <div class="phone-progress-bar" id="r3-bar" style="width:0%"></div>
+                                </div>
+                                <div class="scene-dots" id="r3-dots">
+                                    <div class="scene-dot active"></div>
+                                    <div class="scene-dot"></div>
+                                    <div class="scene-dot"></div>
+                                    <div class="scene-dot"></div>
+                                    <div class="scene-dot"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="characters-tag">
+                            <strong>Personajes</strong>
+                            Chilly (chiller mascota) + Ing. Luis. Sidekicks: manómetro y termómetro con caras neutras.
+                        </div>
+                    </div>
+
+                    <div class="reel-content">
+                        <div class="reel-header">
+                            <div class="reel-number">4</div>
+                            <div class="reel-title-block">
+                                <div class="reel-title">Chillers</div>
+                                <div class="reel-subtitle">Agua del circuito y transferencia térmica</div>
+                            </div>
+                        </div>
+                        <div class="section-label">Copy Out (caption)</div>
+                        <div class="copyout-box">
+                            <div class="copyout-text" id="co-3">Si tu chiller enfría pero consume más energía de lo que
+                                debería, el problema podría no ser el equipo: podría estar en el agua del circuito.
+
+                                La incrustación en el circuito reduce la transferencia térmica, incrementa el trabajo
+                                del compresor y el consumo de energía sube mes a mes — sin que nadie lo detecte hasta
+                                que
+                                hay una falla.
+
+                                En SAQUIMI diagnosticamos el agua del circuito con laboratorio físico-químico propio,
+                                identificamos la causa raíz y diseñamos el programa de tratamiento químico correcto.
+
+                                Agenda tu diagnóstico técnico. Una visita para identificar dónde está el problema.</div>
+                            <button class="copy-btn" onclick="copyText('co-3', this)">
+                                <span>⎘</span> Copiar caption
+                            </button>
+                        </div>
+
+                        <div class="section-label">Escenas</div>
+                        <div class="scenes-grid" id="r3-scenes">
+                            <div class="scene-card active-scene" onclick="jumpScene(3,0)">
+                                <div class="sc-num">1</div>
+                                <div>
+                                    <div class="sc-name">Hook</div>
+                                    <div class="sc-desc">Sala de chillers. Medidor "kWh" sube. Luis entra con tablet,
+                                        mira medidor, luego a cámara. Overlay: "Enfría… pero consume más".</div>
+                                </div>
+                                <div class="sc-dialog"><strong>Diálogo</strong>"Tu chiller enfría. Pero consume más de
+                                    lo que debería — eso tiene causa."</div>
+                                <div class="sc-dur">6s</div>
+                            </div>
+                            <div class="scene-card" onclick="jumpScene(3,1)">
+                                <div class="sc-num">2</div>
+                                <div>
+                                    <div class="sc-name">Señal 1 — tarda más</div>
+                                    <div class="sc-desc">Termómetro sidekick baja lento; cronómetro avanza. Luis marca
+                                        "Señal 1". Chilly con expresión de esfuerzo.</div>
+                                </div>
+                                <div class="sc-dialog"><strong>Diálogo</strong>"Alerta uno: no alcanzas la temperatura
+                                    deseada o no la mantienes estable."</div>
+                                <div class="sc-dur">6s</div>
+                            </div>
+                            <div class="scene-card" onclick="jumpScene(3,2)">
+                                <div class="sc-num">3</div>
+                                <div>
+                                    <div class="sc-name">Señal 2 — operación forzada</div>
+                                    <div class="sc-desc">Manómetro oscila, ventiladores aceleran, Chilly vibra leve.
+                                        Luis anota. Overlay: "Operación forzada".</div>
+                                </div>
+                                <div class="sc-dialog"><strong>Diálogo</strong>"Alerta dos: variaciones frecuentes,
+                                    ajustes manuales constantes, el equipo demanda más de lo que debería."</div>
+                                <div class="sc-dur">6s</div>
+                            </div>
+                            <div class="scene-card" onclick="jumpScene(3,3)">
+                                <div class="sc-num">4</div>
+                                <div>
+                                    <div class="sc-name">Causa: el agua ✦</div>
+                                    <div class="sc-desc">Intercambiador/serpentín con sarro estilizado. Flechas de calor
+                                        bloqueadas. Luis y Gota señalan. Overlay: "Transferencia ↓ = kWh ↑".</div>
+                                </div>
+                                <div class="sc-dialog"><strong>Diálogo</strong>"La causa muchas veces está en el agua:
+                                    la incrustación disminuye la transferencia térmica y el compresor trabaja más."
+                                </div>
+                                <div class="sc-dur">6s</div>
+                            </div>
+                            <div class="scene-card" onclick="jumpScene(3,4)">
+                                <div class="sc-num">5</div>
+                                <div>
+                                    <div class="sc-name">CTA ✦</div>
+                                    <div class="sc-desc">Medidores se estabilizan. Luis a cámara, Chilly "aliviado".
+                                        Overlay: "Diagnóstico del agua — sin costo".</div>
+                                </div>
+                                <div class="sc-dialog"><strong>Diálogo</strong>"Diagnosticamos el agua del circuito. En
+                                    una visita identificamos el problema."</div>
+                                <div class="sc-dur">6s</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- ══════════ REEL 5 ══════════ -->
+            <div class="reel-panel" id="reel-4">
+                <div class="reel-layout">
+                    <div class="phone-wrap">
+                        <div class="phone">
+                            <div class="phone-notch"></div>
+                            <div class="phone-screen">
+                                <div class="scene-num-badge" id="r4-scene-badge">ESCENA 1 / 5</div>
+                                <div class="scene-display">
+                                    <div class="scene-icon-big" id="r4-icon">🦺</div>
+                                    <div class="scene-label" id="r4-label">Hook</div>
+                                    <div class="scene-quote" id="r4-quote">"Si tu operación depende del agua, necesitas
+                                        un programa técnico con método — no solo producto."</div>
+                                    <div class="scene-overlay" id="r4-overlay">Tratamiento químico integral — ISO
+                                        9001:2015</div>
+                                </div>
+                                <div class="phone-progress">
+                                    <div class="phone-progress-bar" id="r4-bar" style="width:0%"></div>
+                                </div>
+                                <div class="scene-dots" id="r4-dots">
+                                    <div class="scene-dot active"></div>
+                                    <div class="scene-dot"></div>
+                                    <div class="scene-dot"></div>
+                                    <div class="scene-dot"></div>
+                                    <div class="scene-dot"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="characters-tag">
+                            <strong>Personaje</strong>
+                            Operador Pro — chaleco naranja, casco azul. Serio y confiable. Arma bloques con tablet.
+                        </div>
+                    </div>
+
+                    <div class="reel-content">
+                        <div class="reel-header">
+                            <div class="reel-number">5</div>
+                            <div class="reel-title-block">
+                                <div class="reel-title">Servicio integral</div>
+                                <div class="reel-subtitle">Técnico mensual · Químico formulado · Limpieza preventiva
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section-label">Copy Out (caption)</div>
+                        <div class="copyout-box">
+                            <div class="copyout-text" id="co-4">SAQUIMI mitiga los efectos de la corrosión e
+                                incrustación en los sistemas de enfriamiento y calentamiento, manteniendo los parámetros
+                                fisicoquímicos del agua dentro de especificación — certificado ISO 9001:2025:
+
+                                ✅ Servicio técnico mensual con análisis físico-químico y reporte escrito
+                                ✅ Producto químico formulado a la medida de tu sistema
+                                ✅ Limpieza química-mecánica preventiva para recuperar eficiencia
+
+                                Más de 30 años trabajando con industria manufacturera, alimenticia, automotriz y
+                                farmacéutica en todo el país (Jalisco, Bajío, Mérida, San Luis y más).
+
+                                Llena el formulario para agendar una visita técnica. Te decimos qué esquema requiere tu
+                                planta.</div>
+                            <button class="copy-btn" onclick="copyText('co-4', this)">
+                                <span>⎘</span> Copiar caption
+                            </button>
+                        </div>
+
+                        <div class="section-label">Escenas</div>
+                        <div class="scenes-grid" id="r4-scenes">
+                            <div class="scene-card active-scene" onclick="jumpScene(4,0)">
+                                <div class="sc-num">1</div>
+                                <div>
+                                    <div class="sc-name">Hook</div>
+                                    <div class="sc-desc">Operador Pro brazos cruzados, fondo de gotas/ondas 3D. Overlay:
+                                        "Tratamiento químico integral — ISO 9001:2015".</div>
+                                </div>
+                                <div class="sc-dialog"><strong>Diálogo</strong>"Si tus procesos requieren agua para
+                                    operar, necesitas servicio químico-técnico especializado."</div>
+                                <div class="sc-dur">6s</div>
+                            </div>
+                            <div class="scene-card" onclick="jumpScene(4,1)">
+                                <div class="sc-num">2</div>
+                                <div>
+                                    <div class="sc-name">Bloque 1 — Servicio técnico mensual ✦</div>
+                                    <div class="sc-desc">Bloque flotante: calendario + checklist. Overlay: "Reporte
+                                        escrito en cada visita".</div>
+                                </div>
+                                <div class="sc-dialog"><strong>Diálogo</strong>"Uno: servicio mensual. Analizamos
+                                    parámetros del agua y documentamos cada visita."</div>
+                                <div class="sc-dur">6s</div>
+                            </div>
+                            <div class="scene-card" onclick="jumpScene(4,2)">
+                                <div class="sc-num">3</div>
+                                <div>
+                                    <div class="sc-name">Bloque 2 — Químico formulado ✦</div>
+                                    <div class="sc-desc">Bloque "Producto químico — formulación propia". Medidor se
+                                        estabiliza. Etiquetas: Corrosión / Incrustación.</div>
+                                </div>
+                                <div class="sc-dialog"><strong>Diálogo</strong>"Dos: química formulada para tu sistema.
+                                    No producto genérico — tratamiento a la medida."</div>
+                                <div class="sc-dur">6s</div>
+                            </div>
+                            <div class="scene-card" onclick="jumpScene(4,3)">
+                                <div class="sc-num">4</div>
+                                <div>
+                                    <div class="sc-name">Bloque 3 — Limpieza preventiva</div>
+                                    <div class="sc-desc">Tubería demo: capa de sarro disminuye visualmente.</div>
+                                </div>
+                                <div class="sc-dialog"><strong>Diálogo</strong>"Tres: limpieza preventiva. Recuperas y
+                                    mantienes la eficiencia antes de que llegue el correctivo."</div>
+                                <div class="sc-dur">6s</div>
+                            </div>
+                            <div class="scene-card" onclick="jumpScene(4,4)">
+                                <div class="sc-num">5</div>
+                                <div>
+                                    <div class="sc-name">Cierre + CTA ✦</div>
+                                    <div class="sc-desc">3 bloques unidos con "+". Overlay: "30 años · ISO 9001:2015 ·
+                                        Formulación propia". Operador señala cámara.</div>
+                                </div>
+                                <div class="sc-dialog"><strong>Diálogo</strong>"Agenda el diagnóstico. Te decimos qué
+                                    esquema requiere tu planta."</div>
+                                <div class="sc-dur">6s</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ==============================================
+     MÓDULO 2: PROPUESTAS WHATSAPP
+     ============================================== -->
+    <div id="module-whatsapp" class="module-panel">
+        <div class="hero">
+            <div class="hero-tag">Contacto directo</div>
+            <h1>Propuestas de <span>WhatsApp</span></h1>
+            <p>Secuencia de toques por WhatsApp estructurada para el seguimiento de solicitudes.</p>
+        </div>
+
+        <div class="container">
+            <div style="display: flex; flex-direction: column; gap: 24px;">
+
+                <div class="card-box">
+                    <div class="badge-sm badge-teal">TOQUE 1 — INMEDIATO</div>
+                    <div class="copy-text-area" id="wa-1">Hola {{Nombre}}, soy {{TuNombre}} de SAQUIMI. Gracias por tu
+                        solicitud. Para ubicar tu caso rápido: ¿el sistema que quieres revisar es chiller, torre,
+                        caldera o equipo periférico?
+
+                        *Diseño sugerido: Título: 'Solicitud recibida', Bullets: 'Sistema • Síntoma • Urgencia', Visual:
+                        Ing. Luis + diagrama simple de circuito de agua.*</div>
+                    <button class="copy-btn" onclick="copyText('wa-1', this)"><span>⎘</span> Copiar mensaje</button>
+                </div>
+
+                <div class="card-box">
+                    <div class="badge-sm badge-teal">TOQUE 2 — +6 HORAS</div>
+                    <div class="copy-text-area" id="wa-2">Hola {{Nombre}}. Para avanzar: cuando el tratamiento químico
+                        del agua se desajusta, lo primero que se nota es más consumo o más variación de parámetros. ¿Qué
+                        estás viendo tú: consume más, tarda más, o se desestabiliza?</div>
+                    <button class="copy-btn" onclick="copyText('wa-2', this)"><span>⎘</span> Copiar mensaje</button>
+                </div>
+
+                <div class="card-box">
+                    <div class="badge-sm badge-teal">TOQUE 3 — +24 HORAS</div>
+                    <div class="copy-text-area" id="wa-3">Hola {{Nombre}}. Te comparto un dato rápido: un chiller con
+                        incrustaciones de apenas 1mm puede consumir hasta un 10% más de energía. ¿Te gustaría que
+                        revisemos si tus parámetros actuales están optimizados?</div>
+                    <button class="copy-btn" onclick="copyText('wa-3', this)"><span>⎘</span> Copiar mensaje</button>
+                </div>
+
+                <div class="card-box">
+                    <div class="badge-sm badge-teal">TOQUE 4 — +48 HORAS</div>
+                    <div class="copy-text-area" id="wa-4">Hola {{Nombre}}. Solo quería confirmar si lograste revisar la
+                        info que te envié ayer. Si tienes dudas con los alcances técnicos o el tiempo de entrega,
+                        avísame y lo resolvemos.</div>
+                    <button class="copy-btn" onclick="copyText('wa-4', this)"><span>⎘</span> Copiar mensaje</button>
+                </div>
+
+                <div class="card-box">
+                    <div class="badge-sm badge-teal">TOQUE 5 — +72 HORAS (CIERRE)</div>
+                    <div class="copy-text-area" id="wa-5">{{Nombre}}, entiendo que puedes estar ocupado. Voy a dejar tu
+                        solicitud en pausa por ahora para no saturar tu chat. Si decides retomar el diagnóstico de
+                        {{Sistema}}, aquí seguimos listos para apoyarte. ¡Saludos!</div>
+                    <button class="copy-btn" onclick="copyText('wa-5', this)"><span>⎘</span> Copiar mensaje</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- ==============================================
+     MÓDULO 3: PROPUESTAS MAILING
+     ============================================== -->
+    <div id="module-mailing" class="module-panel">
+        <div class="hero">
+            <div class="hero-tag">Email Marketing</div>
+            <h1>Propuestas de <span>Mailing</span></h1>
+            <p>Secuencia de correos para nutrición y seguimiento de leads (Workflow 72 hrs).</p>
+        </div>
+
+        <div class="container">
+            <div style="display: flex; flex-direction: column; gap: 32px; max-width: 800px; margin: 0 auto;">
+
+                <!-- MAIL 1 -->
+                <div class="card-box">
+                    <div class="badge-sm">AL MOMENTO</div>
+                    <div class="section-label" style="margin-top:16px;">Asunto</div>
+                    <div class="copy-text-area" id="mail-sub-1"
+                        style="font-weight:600; font-size:18px; color: #fff; margin-bottom: 24px;">Recibimos tu
+                        solicitud — el siguiente paso es agendar una visita de diagnóstico</div>
+                    <div class="section-label">Cuerpo del correo</div>
+                    <div class="copy-text-area" id="mail-body-1">Hola {{Nombre}},
+
+                        Gracias por completar el formulario con tu interés en [Servicio/Equipo].
+
+                        Para avanzar rápido, el siguiente paso es una llamada de 15 minutos para entender la situación
+                        técnica de tu planta y coordinar la visita de uno de nuestros ingenieros.
+
+                        ¿Qué te parece [Mañana a las 10:00 AM] o [Pasado mañana a la misma hora]?
+
+                        Saludos,
+                        Ingeniero experto SAQUIMI</div>
+                    <button class="copy-btn" onclick="copyText('mail-body-1', this)"><span>⎘</span> Copiar
+                        cuerpo</button>
+                </div>
+
+                <!-- MAIL 2 -->
+                <div class="card-box">
+                    <div class="badge-sm">6 HORAS DESPUÉS</div>
+                    <div class="section-label" style="margin-top:16px;">Asunto</div>
+                    <div class="copy-text-area" id="mail-sub-2"
+                        style="font-weight:600; font-size:18px; color: #fff; margin-bottom: 24px;">Seguimiento: Con tu
+                        confirmación avanzamos al diagnóstico de [Sistema]</div>
+                    <div class="section-label">Cuerpo del correo</div>
+                    <div class="copy-text-area" id="mail-body-2">Hola {{Nombre}},
+
+                        Entiendo que el día a día en planta es pesado. Te escribo solo para asegurarme de que recibiste
+                        mi correo anterior.
+
+                        Queremos evitar que [Problema típico: incrustación/corrosión] afecte la eficiencia de tu
+                        operación.
+
+                        Quedo atento a tu respuesta para cerrar el horario de la llamada técnica.
+
+                        Saludos,
+                        Ingeniero experto SAQUIMI</div>
+                    <button class="copy-btn" onclick="copyText('mail-body-2', this)"><span>⎘</span> Copiar
+                        cuerpo</button>
+                </div>
+
+                <!-- MAIL 3 -->
+                <div class="card-box">
+                    <div class="badge-sm">24 HORAS DESPUÉS</div>
+                    <div class="section-label" style="margin-top:16px;">Asunto</div>
+                    <div class="copy-text-area" id="mail-sub-3"
+                        style="font-weight:600; font-size:18px; color: #fff; margin-bottom: 24px;">¿Sigues con problemas
+                        en [Sistema]?</div>
+                    <div class="section-label">Cuerpo del correo</div>
+                    <div class="copy-text-area" id="mail-body-3">Hola {{Nombre}},
+
+                        Normalmente cuando nos contactan es por una de estas tres razones:
+                        1. El equipo está fallando y urge diagnóstico.
+                        2. Los costos de energía por agua no tratada se dispararon.
+                        3. Se requiere un reporte de cumplimiento ambiental o técnico.
+
+                        ¿Cuál es tu prioridad hoy? Responder a este correo nos ayuda a asignar al especialista correcto
+                        para tu llamada.
+
+                        Saludos,
+                        Ingeniero experto SAQUIMI</div>
+                    <button class="copy-btn" onclick="copyText('mail-body-3', this)"><span>⎘</span> Copiar
+                        cuerpo</button>
+                </div>
+
+                <!-- MAIL 4 -->
+                <div class="card-box">
+                    <div class="badge-sm">48 HORAS DESPUÉS</div>
+                    <div class="section-label" style="margin-top:16px;">Asunto</div>
+                    <div class="copy-text-area" id="mail-sub-4"
+                        style="font-weight:600; font-size:18px; color: #fff; margin-bottom: 24px;">Info rápida: El costo
+                        oculto del agua no optimizada</div>
+                    <div class="section-label">Cuerpo del correo</div>
+                    <div class="copy-text-area" id="mail-body-4">Hola {{Nombre}},
+
+                        Te comparto un dato crítico: una caldera o chiller sin el tratamiento químico adecuado puede
+                        perder hasta un 15% de vida útil cada año.
+
+                        Queremos ayudarte a proteger esa inversión.
+
+                        ¿Podemos conversar 10 minutos mañana? Solo necesitamos saber:
+                        1. ¿Tipo de equipo?
+                        2. ¿Qué está pasando? (consumos altos / tarda en estabilizar / paros / parámetros fuera de
+                        rango)
+                        3. ¿En qué ciudad o planta te encuentras?
+
+                        Puedes enviarnos un mensaje rápido por WhatsApp para conversar brevemente:
+                        👉 [Enlace a WhatsApp]
+
+                        Saludos,
+                        Ingeniero experto SAQUIMI</div>
+                    <button class="copy-btn" onclick="copyText('mail-body-4', this)"><span>⎘</span> Copiar
+                        cuerpo</button>
+                </div>
+
+                <!-- MAIL 5 -->
+                <div class="card-box">
+                    <div class="badge-sm">72 HORAS DESPUÉS (CIERRE)</div>
+                    <div class="section-label" style="margin-top:16px;">Asunto</div>
+                    <div class="copy-text-area" id="mail-sub-5"
+                        style="font-weight:600; font-size:18px; color: #fff; margin-bottom: 24px;">Último seguimiento:
+                        ¿Avanzamos con el diagnóstico o cerramos tu solicitud?</div>
+                    <div class="section-label">Cuerpo del correo</div>
+                    <div class="copy-text-area" id="mail-body-5">Hola {{Nombre}},
+
+                        Este es nuestro último intento de contacto por el momento; no queremos ser intrusivos ni saturar
+                        tu bandeja.
+
+                        Si no tenemos respuesta tuya hoy, pausaremos el seguimiento de la solicitud. Pero antes de
+                        cerrarla, si aún tienes interés, por favor responde a este correo o escríbenos por WhatsApp con
+                        una de estas tres opciones:
+
+                        A) Me interesa y quiero avanzar pronto -> te contactaremos de inmediato.
+                        B) Me interesa, pero en [1-3 meses] -> dinos cuándo y te buscaremos en esa fecha exacta.
+                        C) Por ahora no es prioridad -> sin problema, cerramos el seguimiento aquí.
+
+                        Con una sola de estas opciones que nos indiques, tendremos tu respuesta y sabremos cómo
+                        proceder.
+
+                        Quedamos atentos,
+                        Ingeniero experto SAQUIMI</div>
+                    <button class="copy-btn" onclick="copyText('mail-body-5', this)"><span>⎘</span> Copiar
+                        cuerpo</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- ==============================================
+     MÓDULO 4: PROPUESTA DE ARTES Y COPYS
+     ============================================== -->
+    <div id="module-artes" class="module-panel">
+        <div class="hero">
+            <div class="hero-tag">Social Media</div>
+            <h1>Artes y <span>Copys</span></h1>
+            <p>Visualiza el enfoque de diseño y copia los textos complementarios para las publicaciones (Ads y
+                Orgánico).</p>
+        </div>
+
+        <div class="container">
+            <div class="filter-group">
+                <select class="select-filter" id="arte-tipo" onchange="updateArtes()" style="margin-bottom:0;">
+                    <option value="paga">Ads (Campaña de Paga - Meta)</option>
+                    <option value="organico">Post Orgánico</option>
+                </select>
+                <select class="select-filter" id="arte-formato" onchange="updateArtes()" style="margin-bottom:0;">
+                    <option value="carrusel">Carrusel</option>
+                    <option value="estatico">Estático</option>
+                    <option value="video">Video</option>
+                </select>
+            </div>
+
+            <div class="grid-2">
+                <!-- Visor interactivo -->
+                <div>
+                    <div class="section-label">Visualizador de Arte</div>
+                    <div class="arte-preview-box" id="drop-zone">
+                        <input type="file" class="upload-input" accept="image/*" id="file-input">
+                        <div class="arte-placeholder" id="placeholder-content">
+                            <span>🖼️</span>
+                            Arrastra tu diseño aquí<br>o haz click para subir
+                        </div>
+                        <img id="preview-img" alt="Arte Preview" src="">
+                    </div>
+                    <p style="font-size:11px; color:var(--muted); margin-top:8px; text-align:center;">Recomendado:
+                        1080x1080px para estáticos/carrusel</p>
+                </div>
+
+                <!-- Copys dinámicos -->
+                <div>
+                    <div class="card-box" style="height: 100%;">
+                        <div class="badge-sm badge-teal" id="copy-arte-badge">COPY PARA PAGA - CARRUSEL</div>
+
+                        <div class="section-label" style="margin-top:16px;">Título (Gráfico/Video)</div>
+                        <div class="copy-text-area" id="copy-arte-title"
+                            style="font-weight:600; color:#fff; margin-bottom: 20px;">[Carrusel] 3 señales de
+                            incrustación que te están elevando el recibo</div>
+
+                        <div class="section-label">Copy (Caption)</div>
+                        <div class="copy-text-area" id="copy-arte-body" style="margin-bottom: 20px;">Tu equipo de
+                            enfriamiento no solo requiere funcionar; requiere ser eficiente. Desliza para conocer las 3
+                            señales ocultas de incrustación en tu circuito. 👉
+
+                            Con SAQUIMI tienes diagnóstico de laboratorio, formulación específica y póliza ISO
+                            9001:2025.
+
+                            Agenda tu diagnóstico sin costo hoy mismo dando click abajo. 👇</div>
+
+                        <div class="section-label">Llamado a la acción (Botón de Meta)</div>
+                        <div class="copy-text-area" id="copy-arte-cta" style="font-weight:600; color:var(--mint);">Más
+                            información / Enviar Mensaje</div>
+
+                        <button class="copy-btn" onclick="copyText('copy-arte-body', this)"><span>⎘</span> Copiar
+                            Caption</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ==============================================
+     MÓDULO 5: DISEÑOS INDEPENDIENTES
+     ============================================== -->
+    <div id="module-disenos" class="module-panel" style="display:none;">
+        <div class="hero">
+            <div class="hero-tag">Materiales Brand</div>
+            <h1>Diseños <span>Independientes</span></h1>
+            <p>Materiales complementarios de alto impacto, diseñados exclusivamente bajo la nueva identidad visual
+                institucional.</p>
+        </div>
+
+        <div class="container grid-3">
+            <!-- Tarjeta de presentación -->
+            <div class="design-card">
+                <div class="design-card-img">
+                    <!-- Puedes cambiar la URL por las imágenes finales -->
+                    <span style="font-size:40px; opacity:0.3">🪪</span>
+                </div>
+                <div class="design-card-content">
+                    <h3 class="design-card-title">Tarjetas de presentación</h3>
+                    <p class="design-card-desc">Diseño corporativo Premium con códigos QR, textura mate sugerida e
+                        implementación del isotipo actualizado.</p>
+                    <button class="copy-btn" style="margin-top:auto">Ver archivo</button>
+                </div>
+            </div>
+
+            <!-- Volante -->
+            <div class="design-card">
+                <div class="design-card-img">
+                    <span style="font-size:40px; opacity:0.3">📄</span>
+                </div>
+                <div class="design-card-content">
+                    <h3 class="design-card-title">Volante promocional</h3>
+                    <p class="design-card-desc">One-pager enfocado en ventas rápidas. Destaca la oferta del "Diagnóstico
+                        gratuito" con base en los dolores del cliente.</p>
+                    <button class="copy-btn" style="margin-top:auto">Ver archivo</button>
+                </div>
+            </div>
+
+            <!-- Mailing independiente -->
+            <div class="design-card">
+                <div class="design-card-img">
+                    <span style="font-size:40px; opacity:0.3">📧</span>
+                </div>
+                <div class="design-card-content">
+                    <h3 class="design-card-title">Flyer de Mailing Digital</h3>
+                    <p class="design-card-desc">Diseño gráfico para envío masivo HTML. Incorpora los gatillos de
+                        Authority Bias y una CTA muy clara.</p>
+                    <button class="copy-btn" style="margin-top:auto">Ver archivo</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <img src="./assets/img/01. Logotipos/Isotipo original.png" alt="SAQUIMI" class="footer-logo">
+        <p>© 2026 SAQUIMI. Todos los derechos reservados.<br>Desarrollado y diseñado por Strata Studio.</p>
+    </footer>
+
+    <!-- ============================================
+     MÓDULO 6: MATERIALES (API-DRIVEN)
+     ============================================ -->
+    <div id="module-creativos" class="module-panel">
+        <div class="hero">
+            <div class="hero-tag">Central de Entregables</div>
+            <h1>Materiales y <span>Entregables</span></h1>
+            <p>Revisa los materiales que el equipo de Strata ha preparado para ti. Apóyalos con tus comentarios o
+                apúeba/rechaza cada pieza directamente desde aquí.</p>
+        </div>
+
+        <div class="container">
+
+            <!-- PANEL ADMIN — visible solo para administradores logueados -->
+            <div id="admin-upload-panel">
+                <div class="admin-panel-box">
+                    <h3>⬆️ Subir nuevo material</h3>
+                    <form onsubmit="handleCreativeUpload(event)">
+                        <div class="upload-form-grid">
+                            <div class="form-field">
+                                <label>Título *</label>
+                                <input type="text" id="upload-title" placeholder="Ej: Reel FOMO preventivo" required>
+                            </div>
+                            <div class="form-field">
+                                <label>Categoría *</label>
+                                <select id="upload-category">
+                                    <option value="reel">🎬 Reel</option>
+                                    <option value="script">📝 Guión</option>
+                                    <option value="waba">💬 WhatsApp</option>
+                                    <option value="mailing">📧 Mailing</option>
+                                    <option value="carousel">🃏 Carrusel</option>
+                                    <option value="arte">🎨 Arte / Diseño</option>
+                                </select>
+                            </div>
+                            <div class="form-field">
+                                <label>Descripción</label>
+                                <input type="text" id="upload-desc" placeholder="Descripción breve (opcional)">
+                            </div>
+                        </div>
+                        <div class="form-field" style="margin-bottom: 20px;">
+                            <label>Archivo adjunto (video, imagen, PDF…)</label>
+                            <input type="file" id="upload-file" accept="*/*">
+                        </div>
+                        <button type="submit" class="upload-submit-btn">⬆️ Subir Material</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- GRID DINÁMICO — se puebla con API -->
+            <div id="dynamic-creatives-grid"></div>
+
+        </div>
+    </div>
+
+    <!-- ============================================
+     MÓDULO 7: ADMIN PANEL
+     ============================================ -->
+    <div id="module-admin" class="module-panel">
+        <div class="hero">
+            <div class="hero-tag">Administración</div>
+            <h1>Panel de <span>Administrador</span></h1>
+            <p>Gestiona usuarios, roles, cuentas de cliente y marcas desde aquí. Solo visible para administradores.</p>
+        </div>
+        <div class="container">
+            <div id="admin-panel-content">
+                <div class="empty-state">
+                    <span>🔐</span>
+                    <p>Inicia sesión como administrador para acceder a este panel.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Script para manejar navegación entre los tabs principales
+        function switchMainTab(moduleId, btnElement) {
+            document.querySelectorAll('.module-panel').forEach(p => p.classList.remove('active'));
+            document.querySelectorAll('.main-tab-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById(moduleId).classList.add('active');
+            btnElement.classList.add('active');
+        }
+
+        // Mostrar/ocultar Admin tab segun rol
+        function refreshAdminUI() {
+            const adminTab = document.getElementById('admin-nav-tab');
+            const brandBox = document.getElementById('brand-switcher-box');
+            // Estos los controla api.js via updateAuthUI y switchMainTab override
+        }
+
+        // Script reels simplificado
+        function switchReel(index) {
+            document.querySelectorAll('.reel-panel').forEach(p => p.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById(`reel-${index}`).classList.add('active');
+            document.querySelector(`[data-reel="${index}"]`).classList.add('active');
+        }
+
+        // Utilidad de copiado general
+        function copyText(elementId, btn) {
+            const textToCopy = document.getElementById(elementId).innerText || document.getElementById(elementId).textContent;
+            navigator.clipboard.writeText(textToCopy).then(() => {
+                const originalText = btn.innerHTML;
+                btn.innerHTML = '<span>✔️</span> Copiado';
+                btn.classList.add('copied');
+                setTimeout(() => {
+                    btn.innerHTML = originalText;
+                    btn.classList.remove('copied');
+                }, 2000);
+            });
+        }
+
+        // Lógica Artes
+        function updateArtes() {
+            const tipo = document.getElementById('arte-tipo').value;
+            const formato = document.getElementById('arte-formato').value;
+            const badge = document.getElementById('copy-arte-badge');
+            const t = document.getElementById('copy-arte-title');
+            const b = document.getElementById('copy-arte-body');
+            const c = document.getElementById('copy-arte-cta');
+
+            badge.innerText = `COPY PARA ${tipo.toUpperCase()} - ${formato.toUpperCase()}`;
+
+            if (tipo === 'organico') {
+                t.innerText = 'Sin propuestas disponibles';
+                b.innerText = `Por el momento no tenemos propuestas de contenido orgánico desarrolladas. Todas las campañas activas sugeridas están enfocadas en pauta digital (Ads) para un retorno medible e inmediato.`;
+                c.innerText = '-';
+                return;
+            }
+
+            // Si es paga
+            if (formato === 'carrusel') {
+                t.innerText = '[Carrusel] 3 señales de incrustación que te están elevando el recibo';
+                b.innerText = `Tu equipo de enfriamiento no solo requiere funcionar; requiere ser eficiente. Desliza para conocer las 3 señales ocultas de incrustación en tu circuito. 👉
+
+Con SAQUIMI tienes diagnóstico de laboratorio, formulación específica y póliza ISO 9001:2025.
+
+Agenda tu diagnóstico sin costo hoy mismo dando click abajo. 👇`;
+                c.innerText = 'Más información / Enviar Mensaje';
+            } else if (formato === 'estatico') {
+                t.innerText = '¿Cuánto te cuesta silenciosamente un mal tratamiento?';
+                b.innerText = `El sobreconsumo energético provocado por la incrustación no perdonará tu próximo recibo.
+
+Protegemos tu capital y tus operaciones con un servicio químico-técnico que incluye formulación a la medida, visitas mensuales y análisis certificados ISO.
+
+No dejes tus chillers o calderas a la suerte.
+Agenda tu diagnóstico gratuito en el enlace. 👇`;
+                c.innerText = 'Más información / Contactar';
+            } else {
+                t.innerText = '[Video] El agua de tu planta exige control';
+                b.innerText = `Un sistema de enfriamiento sin parámetros controlados es un paro no programado a punto de ocurrir.
+
+En SAQUIMI llevamos más de 30 años previniendo fallas y reduciendo el consumo eléctrico en la industria de Jalisco. 
+
+Acompáñanos a descubrir en 60 segundos por qué las empresas clase mundial migran a nuestro programa de tratamiento con ISO 9001:2025.
+
+👉 Envíanos un mensaje y programa tu diagnóstico sin costo.`;
+                c.innerText = 'Ver video / Enviar WhatsApp';
+            }
+        }
+
+        // Interacción Drag & Drop de imagen en visualizador
+        const dropZone = document.getElementById('drop-zone');
+        const fileInput = document.getElementById('file-input');
+        const previewImg = document.getElementById('preview-img');
+        const placeholder = document.getElementById('placeholder-content');
+
+        ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+            dropZone.addEventListener(eventName, preventDefaults, false);
+        });
+        function preventDefaults(e) { e.preventDefault(); e.stopPropagation(); }
+
+        ['dragenter', 'dragover'].forEach(eventName => {
+            dropZone.addEventListener(eventName, () => dropZone.classList.add('drag-over'), false);
+        });
+        ['dragleave', 'drop'].forEach(eventName => {
+            dropZone.addEventListener(eventName, () => dropZone.classList.remove('drag-over'), false);
+        });
+
+        dropZone.addEventListener('drop', handleDrop, false);
+        fileInput.addEventListener('change', function () { handleFiles(this.files); });
+
+        function handleDrop(e) {
+            let dt = e.dataTransfer;
+            let files = dt.files;
+            handleFiles(files);
+        }
+        function handleFiles(files) {
+            if (files.length && files[0].type.startsWith('image/')) {
+                const reader = new FileReader();
+                reader.onload = function (e) {
+                    previewImg.src = e.target.result;
+                    previewImg.style.display = 'block';
+                    placeholder.style.display = 'none';
+                }
+                reader.readAsDataURL(files[0]);
+            }
+        }
+    </script>
+    <script src="assets/api.js"></script>
+
+    <!-- AUTH MODAL -->
+    <div id="auth-modal"
+        style="display:none; position:fixed; inset:0; background:rgba(7,20,35,0.85); backdrop-filter:blur(10px); z-index:999; align-items:center; justify-content:center;">
+        <div class="card-box" style="width: 100%; max-width: 400px; padding: 32px; position:relative;">
+            <button onclick="closeAuthModal()"
+                style="position:absolute; top:16px; right:16px; background:none; border:none; color:var(--text); cursor:pointer; font-size:16px;">✕</button>
+            <h2 style="margin-bottom: 24px;">Iniciar Sesión</h2>
+            <form onsubmit="submitLogin(event)">
+                <div style="margin-bottom: 16px;">
+                    <label style="display:block; font-size:12px; margin-bottom:8px; color:var(--muted)">Correo
+                        electrónico</label>
+                    <input type="email" id="auth-email" class="select-filter"
+                        style="width:100%; max-width:100%; margin-bottom:0;" required>
+                </div>
+                <div style="margin-bottom: 24px;">
+                    <label
+                        style="display:block; font-size:12px; margin-bottom:8px; color:var(--muted)">Contraseña</label>
+                    <input type="password" id="auth-pass" class="select-filter"
+                        style="width:100%; max-width:100%; margin-bottom:0;" required>
+                </div>
+        </div>
+        <button type="submit" class="tab-btn active" style="width:100%; padding:12px; font-size:14px;">Ingresar
+            al Panel</button>
+        </form>
+        <div class="auth-divider" style="margin-top:20px;">o</div>
+        <button class="google-btn" onclick="loginWithGoogle()">
+            <svg width="18" height="18" viewBox="0 0 18 18">
+                <path fill="#4285F4"
+                    d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844c-.209 1.125-.843 2.078-1.796 2.717v2.258h2.908c1.702-1.567 2.684-3.874 2.684-6.615z" />
+                <path fill="#34A853"
+                    d="M9 18c2.43 0 4.467-.806 5.956-2.18l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332A8.997 8.997 0 0 0 9 18z" />
+                <path fill="#FBBC05"
+                    d="M3.964 10.71A5.41 5.41 0 0 1 3.682 9c0-.593.102-1.17.282-1.71V4.958H.957A8.996 8.996 0 0 0 0 9c0 1.452.348 2.827.957 4.042l3.007-2.332z" />
+                <path fill="#EA4335"
+                    d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0A8.997 8.997 0 0 0 .957 4.958L3.964 6.29C4.672 4.163 6.656 3.58 9 3.58z" />
+            </svg>
+            Continuar con Google
+        </button>
+    </div>
+    </div>
+
+    <!-- ADMIN MODAL -->
+    <div id="admin-login-modal"
+        style="display:none; position:fixed; inset:0; background:rgba(7,20,35,0.92); backdrop-filter:blur(12px); z-index:1000; align-items:center; justify-content:center;">
+        <div
+            style="background:#0e2440; border:1px solid rgba(41,222,161,0.3); border-radius:16px; padding:36px; width:340px; position:relative;">
+            <button onclick="toggleAdminLogin()"
+                style="position:absolute; top:14px; right:16px; background:none; border:none; color:#6b8fa8; cursor:pointer; font-size:18px;">✕</button>
+            <h3 style="margin-bottom:24px; font-family:'Special Gothic',sans-serif; font-size:18px;">Acceso
+                Administrador</h3>
+            <input id="admin-pass-input" type="password" placeholder="Contraseña" class="select-filter"
+                style="width:100%; max-width:100%; margin-bottom:16px;"
+                onkeydown="if(event.key==='Enter') checkAdminPass()">
+            <button onclick="checkAdminPass()" class="tab-btn active"
+                style="width:100%; padding:12px; font-size:14px;">Ingresar</button>
+            <p id="admin-err" style="color:#ef4444; font-size:12px; margin-top:10px; display:none;">Contraseña
+                incorrecta.</p>
+        </div>
+    </div>
+
+    <script>
+        const ADMIN_PASS = 'saquimi2026';
+        let isAdmin = false;
+
+        function toggleAdminLogin() {
+            const m = document.getElementById('admin-login-modal');
+            if (isAdmin) {
+                logoutAdmin(); return;
+            }
+            m.style.display = m.style.display === 'flex' ? 'none' : 'flex';
+            setTimeout(() => document.getElementById('admin-pass-input').focus(), 100);
+        }
+
+        function checkAdminPass() {
+            const val = document.getElementById('admin-pass-input').value;
+            if (val === ADMIN_PASS) {
+                document.getElementById('admin-login-modal').style.display = 'none';
+                document.getElementById('admin-err').style.display = 'none';
+                isAdmin = true;
+                document.body.classList.add('is-admin');
+                // Mostrar tab de Diseños
+                const nav = document.querySelector('.main-nav');
+                const btn = document.createElement('button');
+                btn.className = 'main-tab-btn admin-nav-btn';
+                btn.innerHTML = '<span>✨</span> Diseños Independientes';
+                btn.onclick = function () { switchMainTab('module-disenos', btn); };
+                nav.appendChild(btn);
+
+                // Botón Prompts de Producción (solo admin)
+                const btnPrompts = document.createElement('button');
+                btnPrompts.className = 'main-tab-btn admin-nav-btn';
+                btnPrompts.innerHTML = '<span>🎬</span> Prompts Producción';
+                btnPrompts.onclick = function () { switchMainTab('module-prompts', btnPrompts); };
+                nav.appendChild(btnPrompts);
+                document.getElementById('module-prompts').style.display = '';
+
+                // Botón Carruseles Meta (solo admin)
+                const btnCarruseles = document.createElement('button');
+                btnCarruseles.className = 'main-tab-btn admin-nav-btn';
+                btnCarruseles.innerHTML = '<span>🃏</span> Carruseles';
+                btnCarruseles.onclick = function () { switchMainTab('module-carruseles', btnCarruseles); };
+                nav.appendChild(btnCarruseles);
+                document.getElementById('module-carruseles').style.display = '';
+
+                document.getElementById('admin-btn').innerHTML = '🔓 Admin';
+                document.getElementById('module-disenos').style.display = '';
+            } else {
+                document.getElementById('admin-err').style.display = 'block';
+            }
+        }
+
+        function logoutAdmin() {
+            isAdmin = false;
+            document.body.classList.remove('is-admin');
+            document.getElementById('admin-btn').innerHTML = '🔒 Admin';
+            // Ocultar tab y panel
+            document.querySelectorAll('.admin-nav-btn').forEach(b => b.remove());
+            ['module-disenos','module-prompts','module-carruseles'].forEach(function(id){var el=document.getElementById(id);if(el)el.style.display='none';});
+            // Si estaba en diseños, volver a reels
+            const p = document.getElementById('module-disenos');
+            if (p.classList.contains('active')) {
+                switchMainTab('module-reels', document.querySelector('[onclick*="module-reels"]'));
+            }
+        }
+    </script>
+
+
+<!-- MÓDULO CARRUSELES META (solo admin) -->
+<div id="module-carruseles" class="module-panel" style="display:none;">
+    <div class="hero">
+        <div class="hero-tag">Paid Social  Meta Ads</div>
+        <h1>Propuestas de <span>Carrusel</span></h1>
+        <p>Dos propuestas listas para campaña de paga en Meta. Cada diapositiva incluye copy, descripción visual y notas de producción.</p>
+    </div>
+    <div class="container" style="max-width:860px;margin:0 auto;">
+
+        <div class="section-label">Propuesta A  FOMO / Costo oculto</div>
+        <div class="card-box" style="margin-bottom:32px;">
+            <div class="badge-sm">CARRUSEL META  5 DIAPOSITIVAS</div>
+            <div style="border-left:3px solid var(--mint);padding-left:16px;margin:20px 0 16px;">
+                <div style="font-size:11px;font-weight:700;color:var(--mint);letter-spacing:1px;margin-bottom:6px;">PORTADA  SLIDE 1</div>
+                <div style="font-weight:700;color:#fff;font-size:16px;margin-bottom:4px;">¿Tu equipo opera pero consume más de lo que debería?</div>
+                <div style="color:var(--muted);font-size:13px;margin-bottom:8px;">El problema podría estar en el agua  no en el equipo.</div>
+                <div style="font-size:11px;color:var(--teal);"> Chilly bajo estrés con medidor kWh en rojo. Texto overlay blanco sobre fondo azul oscuro SAQUIMI.</div>
+            </div>
+            <div style="border-left:3px solid var(--border-md);padding-left:16px;margin-bottom:16px;">
+                <div style="font-size:11px;font-weight:700;color:var(--muted);letter-spacing:1px;margin-bottom:6px;">SLIDE 2  PROBLEMA</div>
+                <div style="font-weight:600;color:#fff;margin-bottom:4px;">La incrustación y la corrosión trabajan en silencio</div>
+                <div style="color:var(--muted);font-size:13px;margin-bottom:8px;">Cada mm de sarro en un intercambiador reduce hasta un 10% la eficiencia térmica. Tu compresor trabaja más  y tu recibo lo refleja.</div>
+                <div style="font-size:11px;color:var(--teal);"> Infografía: corte transversal tubería con sarro vs tubería limpia. Íconos: Eficiencia  / Consumo .</div>
+            </div>
+            <div style="border-left:3px solid var(--border-md);padding-left:16px;margin-bottom:16px;">
+                <div style="font-size:11px;font-weight:700;color:var(--muted);letter-spacing:1px;margin-bottom:6px;">SLIDE 3  SEÑALES</div>
+                <div style="font-weight:600;color:#fff;margin-bottom:4px;">3 alertas que pasan desapercibidas:</div>
+                <div style="color:var(--muted);font-size:13px;margin-bottom:8px;"> No alcanzas la temperatura deseada<br> Ajustas con más frecuencia de lo normal<br> El consumo energético sube sin causa aparente</div>
+                <div style="font-size:11px;color:var(--teal);"> Lista estilizada con íconos. Color progresivo: verde  amarillo  naranja.</div>
+            </div>
+            <div style="border-left:3px solid var(--border-md);padding-left:16px;margin-bottom:16px;">
+                <div style="font-size:11px;font-weight:700;color:var(--muted);letter-spacing:1px;margin-bottom:6px;">SLIDE 4  SOLUCIÓN</div>
+                <div style="font-weight:600;color:#fff;margin-bottom:4px;">El programa de SAQUIMI actúa antes de que llegue el paro</div>
+                <div style="color:var(--muted);font-size:13px;margin-bottom:8px;"> Diagnóstico físico-químico con laboratorio propio<br> Tratamiento a la medida de tu sistema<br> Reporte escrito en cada visita  ISO 9001:2025</div>
+                <div style="font-size:11px;color:var(--teal);"> Ing. Luis con tablet en sala de chillers. Checklist flotante. Fondo azul profundo, rim light técnico.</div>
+            </div>
+            <div style="border-left:3px solid var(--mint);padding-left:16px;margin-bottom:20px;">
+                <div style="font-size:11px;font-weight:700;color:var(--mint);letter-spacing:1px;margin-bottom:6px;">SLIDE 5  CTA</div>
+                <div style="font-weight:700;color:#fff;font-size:16px;margin-bottom:4px;">Agenda tu diagnóstico técnico</div>
+                <div style="color:var(--muted);font-size:13px;">En una visita identificamos el problema. Sin compromisos.</div>
+            </div>
+            <div class="section-label">Caption</div>
+            <div class="copyout-box">
+                <div class="copyout-text" id="carr-a-caption">¿Tu sistema opera pero el consumo energético no para de subir?
+
+La causa más común no es el equipo  es el agua del circuito.
+
+Desliza para descubrir las 3 alertas que tu planta ya está dando y que casi nadie detecta a tiempo. 
+
+Con SAQUIMI tienes diagnóstico físico-químico, tratamiento a la medida y seguimiento documentado  certificado ISO 9001:2025.
+
+ Agenda tu visita técnica en el enlace de abajo.</div>
+                <button class="copy-btn" onclick="copyText('carr-a-caption', this)"><span></span> Copiar caption</button>
+            </div>
+        </div>
+
+        <div class="section-label">Propuesta B  Prueba social / Diferenciador</div>
+        <div class="card-box" style="margin-bottom:32px;">
+            <div class="badge-sm badge-teal">CARRUSEL META  5 DIAPOSITIVAS</div>
+            <div style="border-left:3px solid var(--mint);padding-left:16px;margin:20px 0 16px;">
+                <div style="font-size:11px;font-weight:700;color:var(--mint);letter-spacing:1px;margin-bottom:6px;">PORTADA  SLIDE 1</div>
+                <div style="font-weight:700;color:#fff;font-size:16px;margin-bottom:4px;">30 años protegiendo sistemas críticos de agua industrial</div>
+                <div style="color:var(--muted);font-size:13px;">Ser respaldados por 3 décadas de experiencia nos enseñó: en industria necesitas certeza  no promesas.</div>
+            </div>
+            <div style="border-left:3px solid var(--border-md);padding-left:16px;margin-bottom:16px;">
+                <div style="font-size:11px;font-weight:700;color:var(--muted);letter-spacing:1px;margin-bottom:6px;">SLIDE 2  CREDENCIAL</div>
+                <div style="font-weight:600;color:#fff;margin-bottom:4px;">Análisis físico-químico con laboratorio propio</div>
+                <div style="color:var(--muted);font-size:13px;">No trabajamos con suposiciones. Cada programa parte de datos reales del agua de tu sistema.</div>
+            </div>
+            <div style="border-left:3px solid var(--border-md);padding-left:16px;margin-bottom:16px;">
+                <div style="font-size:11px;font-weight:700;color:var(--muted);letter-spacing:1px;margin-bottom:6px;">SLIDE 3  PROCESO</div>
+                <div style="font-weight:600;color:#fff;margin-bottom:4px;">Nuestro método en 3 pasos</div>
+                <div style="color:var(--muted);font-size:13px;"> Diagnóstico físico-químico<br> Química formulada para tu sistema<br> Reporte escrito en cada visita</div>
+            </div>
+            <div style="border-left:3px solid var(--border-md);padding-left:16px;margin-bottom:16px;">
+                <div style="font-size:11px;font-weight:700;color:var(--muted);letter-spacing:1px;margin-bottom:6px;">SLIDE 4  DIFERENCIADOR</div>
+                <div style="font-weight:600;color:#fff;margin-bottom:4px;">¿Ya tienes proveedor pero no recibes seguimiento documentado?</div>
+                <div style="color:var(--muted);font-size:13px;">El laboratorio propio y el reporte por visita son lo que nos distingue.</div>
+            </div>
+            <div style="border-left:3px solid var(--mint);padding-left:16px;margin-bottom:20px;">
+                <div style="font-size:11px;font-weight:700;color:var(--mint);letter-spacing:1px;margin-bottom:6px;">SLIDE 5  CTA</div>
+                <div style="font-weight:700;color:#fff;font-size:16px;">Una visita es suficiente para saber qué necesita tu planta</div>
+            </div>
+            <div class="section-label">Caption</div>
+            <div class="copyout-box">
+                <div class="copyout-text" id="carr-b-caption">Ser respaldados por más de 30 años de experiencia en tratamiento químico industrial nos enseñó que la diferencia no está en el producto  está en el método.
+
+Desliza para ver cómo trabajamos y por qué nuestros clientes confían en nosotros por años. 
+
+ Laboratorio físico-químico propio
+ Tratamiento formulado a la medida
+ Reporte documentado en cada visita
+ Certificación ISO 9001:2025
+
+¿Ya tienes proveedor pero no recibes seguimiento formal? Vale la pena revisar.
+
+ Agenda tu visita de diagnóstico en el enlace.</div>
+                <button class="copy-btn" onclick="copyText('carr-b-caption', this)"><span></span> Copiar caption</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- MÓDULO PROMPTS PRODUCCIÓN (solo admin) -->
+<div id="module-prompts" class="module-panel" style="display:none;">
+    <div class="hero">
+        <div class="hero-tag">Producción  Solo Admin</div>
+        <h1>Prompts de <span>Producción</span></h1>
+        <p>Prompts listos para Kling (video), imagen de escenas y toques WhatsApp. Uso exclusivo del equipo Strata.</p>
+    </div>
+    <div class="container" style="max-width:860px;margin:0 auto;">
+
+        <div class="section-label">Personajes  Imagen (Gemini / Freepik AI)</div>
+
+        <div class="card-box">
+            <div class="badge-sm">PERSONAJE 1  Ing. Luis (El Guía)</div>
+            <div class="copyout-text" id="p-luis" style="margin-top:14px;font-size:13px;line-height:1.7;">3D hyperrealistic illustration, premium B2B corporate mascot style (Pixar/Disney industrial). Male industrial engineer "Ing. Luis", 35-40 years old, empathetic authority posture, direct eye contact, open symmetric body language. Wearing: clean light grey industrial shirt, matte blue corporate safety helmet (no logos), solid orange reflective vest. Holding ultra-thin tablet with technical report. Background: impeccable machine room or physical-chemical lab, subtle bokeh, cinematic rim lighting. ISO 9001 quality aesthetic.
+
+[CRITICAL SAFE ZONE] Medium-wide to full body framing. Lower 25% = intentionally empty clean industrial floor. No hands, feet or key objects in this lower third. Mandatory crop safe area.</div>
+            <button class="copy-btn" onclick="copyText('p-luis', this)"><span></span> Copiar prompt</button>
+        </div>
+
+        <div class="card-box">
+            <div class="badge-sm">PERSONAJE 2  Gota Pro (El Asistente Técnico)</div>
+            <div class="copyout-text" id="p-gota" style="margin-top:14px;font-size:13px;line-height:1.7;">3D render of corporate-industrial humanoid water drop character "Gota Pro". Premium corporate animation style. Material: ultra-pure translucent water with stunning caustics and high-res light refractions. Large expressive wise eyes. Small transparent safety glasses and white technical helmet. Body language: perfect chemical control, ISO auditor approving results (thumbs-up or pointing at checklist). Background: technological blue tones, defocused industrial walls.
+
+[CRITICAL SAFE ZONE] Ultra-wide framing. Character centered, slightly upward, forcing massive negative space in lower 25%. Bottom strip strictly empty  no limb or shadow of Gota Pro in safe crop zone.</div>
+            <button class="copy-btn" onclick="copyText('p-gota', this)"><span></span> Copiar prompt</button>
+        </div>
+
+        <div class="card-box">
+            <div class="badge-sm">PERSONAJE 3  Chilly bajo estrés</div>
+            <div class="copyout-text" id="p-chilly-stress" style="margin-top:14px;font-size:13px;line-height:1.7;">3D hyperrealistic humanized Chiller mascot. Expression: intense effort, frustration, thermal fatigue. Grayish coloring with yellowish overheating zones, pipes clogged with reddish scale (incrustation/corrosion). Vents vibrating, emitting dense heavy air. Threatening orange backlight.
+
+[CRITICAL SAFE ZONE] Lower 25% = empty industrial concrete floor, no details or cables.</div>
+            <button class="copy-btn" onclick="copyText('p-chilly-stress', this)"><span></span> Copiar prompt</button>
+        </div>
+
+        <div class="card-box">
+            <div class="badge-sm">PERSONAJE 3B  Chilly post-tratamiento</div>
+            <div class="copyout-text" id="p-chilly-ok" style="margin-top:14px;font-size:13px;line-height:1.7;">3D humanized Chiller mascot after SAQUIMI treatment. Completely relaxed, smiling, relief in mechanical eyes. Gleaming grilles, shining surface clean of rust. Crystalline cold air waves, light white vapor = peak thermal efficiency. Color palette: glacial blues and pure silver grays.
+
+[CRITICAL SAFE ZONE] Bottom 30% = strictly clean empty floor, no parts or tools.</div>
+            <button class="copy-btn" onclick="copyText('p-chilly-ok', this)"><span></span> Copiar prompt</button>
+        </div>
+
+        <div class="section-label" style="margin-top:32px;">Video  Kling AI (por escena)</div>
+        <p style="color:var(--muted);font-size:13px;margin-bottom:24px;">Usa en kling.kuaishou.com  Duración: 5-6 seg por escena  Formato 9:16</p>
+
+        <div style="display:flex;flex-direction:column;gap:16px;">
+            <div class="card-box">
+                <div class="badge-sm">REEL 1  FOMO  ESCENA 1  Hook</div>
+                <div class="copyout-text" id="k-r1-s1" style="margin-top:12px;font-size:13px;line-height:1.7;">Cinematic 9:16 vertical video, 6 seconds. Industrial engineer (blue helmet, orange vest) enters machine room with tablet. Energy consumption meter on wall slowly rises. He looks at meter, then directly at camera  concerned but controlled. Overlay text fades in: "Si funciona ¿por qué cuesta más?" Cool industrial fluorescent lighting, slight rim light. Slow push-in from wide to medium. Environmental sound only.</div>
+                <button class="copy-btn" onclick="copyText('k-r1-s1', this)"><span></span> Copiar</button>
+            </div>
+            <div class="card-box">
+                <div class="badge-sm">REEL 1  FOMO  ESCENA 4  Método SAQUIMI</div>
+                <div class="copyout-text" id="k-r1-s4" style="margin-top:12px;font-size:13px;line-height:1.7;">Cinematic 9:16, 6 seconds. Ing. Luis takes liquid sample from industrial pipe and reads lab vial with focus. Background: floating 3D diagram "Diagnóstico  Programa  Seguimiento ISO". Gota Pro places checkmarks on each step. Clean technical white lighting. Dutch angle, intimate close-medium shot. Overlay: "Diagnóstico físico-químico  ISO 9001:2025".</div>
+                <button class="copy-btn" onclick="copyText('k-r1-s4', this)"><span></span> Copiar</button>
+            </div>
+            <div class="card-box">
+                <div class="badge-sm">REEL 4  CHILLERS  ESCENA 1  Hook</div>
+                <div class="copyout-text" id="k-r4-s1" style="margin-top:12px;font-size:13px;line-height:1.7;">Cinematic 9:16, 6 seconds. Chiller mascot (humanized industrial cooling unit) operating with visible effort  vents spinning fast, gauge numbers climbing. Luis enters frame with tablet, glances at machine, then looks at camera. Overlay: "Enfría pero consume más". Cool blue industrial lighting with orange warning glow in background. Slow push-in. Subtle machine hum sound increasing.</div>
+                <button class="copy-btn" onclick="copyText('k-r4-s1', this)"><span></span> Copiar</button>
+            </div>
+            <div class="card-box">
+                <div class="badge-sm">REEL 4  CHILLERS  ESCENA 4  Causa</div>
+                <div class="copyout-text" id="k-r4-s4" style="margin-top:12px;font-size:13px;line-height:1.7;">Cinematic 9:16, 6 seconds. Close-up heat exchanger with stylized scale buildup. Animated heat-flow arrows partially blocked by incrustation layer. Luis and Gota Pro point at blockage. Numbers appear: "Transferencia  / Consumo ". Overlay: "La causa muchas veces está en el agua". Technical blue lighting, macro lens simulation.</div>
+                <button class="copy-btn" onclick="copyText('k-r4-s4', this)"><span></span> Copiar</button>
+            </div>
+        </div>
+
+        <div class="section-label" style="margin-top:32px;">Imagen  Toques de WhatsApp</div>
+        <p style="color:var(--muted);font-size:13px;margin-bottom:24px;">Formato cuadrado 1:1 o 4:5 para cada toque de la secuencia de seguimiento.</p>
+
+        <div style="display:flex;flex-direction:column;gap:16px;padding-bottom:48px;">
+            <div class="card-box">
+                <div class="badge-sm">TOQUE 1  Inmediato  Diagnóstico agendado</div>
+                <div class="copyout-text" id="wa-t1" style="margin-top:12px;font-size:13px;line-height:1.7;">Professional B2B square image (1:1). Ing. Luis holding clean clipboard with diagnostic checklist, standing confidently in front of industrial equipment. Clean technical background. Overlay: "Tu diagnóstico está agendado ". Brand colors: navy blue, mint green accent. Premium corporate photography style.
+
+[SAFE ZONE] Lower 20% empty floor area for WhatsApp crop.</div>
+                <button class="copy-btn" onclick="copyText('wa-t1', this)"><span></span> Copiar</button>
+            </div>
+            <div class="card-box">
+                <div class="badge-sm">TOQUE 2  Seguimiento  Costo de la inacción</div>
+                <div class="copyout-text" id="wa-t2" style="margin-top:12px;font-size:13px;line-height:1.7;">Dramatic 1:1 industrial image. Split view: left = scale buildup on pipe (orange-red, problem state). Right = clean pipe with crystal-clear water flowing (blue-mint, solution state). No text in image. High contrast, cinematic CGI quality. Visceral visualization of inaction cost vs SAQUIMI treatment.
+
+[SAFE ZONE] Bottom 20% of both halves = plain surface, no pipes or elements.</div>
+                <button class="copy-btn" onclick="copyText('wa-t2', this)"><span></span> Copiar</button>
+            </div>
+            <div class="card-box">
+                <div class="badge-sm">TOQUE 3  Valor  30 años de experiencia</div>
+                <div class="copyout-text" id="wa-t3" style="margin-top:12px;font-size:13px;line-height:1.7;">Premium corporate portrait (1:1). Ing. Luis in audit mode  formal posture, holding "CONTROL" folder with ISO seal. Clean technical lab background. Confident direct eye contact. Overlay: "30 años  ISO 9001:2025". Navy blue and mint palette. Slight chest-up low angle for authority bias.
+
+[SAFE ZONE] Lower 20% = defocused floor or plain dark background. No feet visible.</div>
+                <button class="copy-btn" onclick="copyText('wa-t3', this)"><span></span> Copiar</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
+
